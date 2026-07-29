@@ -1,0 +1,3 @@
+[submodule "thirdparty/vector_blf"]
+	path = thirdparty/vector_blf
+	url = git@github.com:Technica-Engineering/vector_blf.git
